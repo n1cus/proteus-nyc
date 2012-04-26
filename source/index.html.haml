@@ -1,16 +1,31 @@
 !!! 5
 %html{:lang => 'en'}
   %head
-    %title Title
+    %title Proteus Security
     %meta{:charset => "UTF-8"}
     %meta{:name => "description", :content => ""}/
     %meta{:name => "keywords", :content => ""}/
-    %link{:rel => 'stylesheet', :href => 'stylesheets/app.css'}
+    %link{:rel => 'stylesheet', :href => 'stylesheets/proteus.css'}
     %script{:src => 'javascripts/jquery.1.7.1.min.js'}
     %script{:src => 'javascripts/jquery.easing.1.3.js'}
-    
-    // HTML5 tags support for legacy browsers.
     %script{:src => 'javascripts/html5shiv.js'}
-    
+    %script{:src => 'javascripts/submitform.js'}     
     %script{:src => 'javascripts/apps.js'}
   %body
+
+
+    %form{:method => "post", :id => "sendEmail"}
+      %label Name
+      %input{:type => "text", :name => "name", :id => "name"}
+
+      %label E-mail
+      %input{:type => "email", :name => "email", :id => "email"}
+
+      %label Telephone
+      %input{:type => "text", :name => "telephone", :id => "telephone"}
+
+      %textarea{:name => "comments", :id => "comments"}
+      
+      %button{:type => "submit", :id => "submit"} Submit
+      %input{:type => "hidden", :name => "submitted", :id => "submitted", :value => "true"}
+    .clearing

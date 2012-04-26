@@ -1,16 +1,29 @@
 <!DOCTYPE html>
 <html lang='en'>
   <head>
-    <title>Title</title>
+    <title>Proteus Security</title>
     <meta charset='UTF-8' />
     <meta content='' name='description' />
     <meta content='' name='keywords' />
-    <link href='stylesheets/app.css' rel='stylesheet' />
+    <link href='stylesheets/proteus.css' rel='stylesheet' />
     <script src='javascripts/jquery.1.7.1.min.js'></script>
     <script src='javascripts/jquery.easing.1.3.js'></script>
-    <!-- / HTML5 tags support for legacy browsers. -->
     <script src='javascripts/html5shiv.js'></script>
+    <script src='javascripts/submitform.js'></script>
     <script src='javascripts/apps.js'></script>
   </head>
-  <body></body>
+  <body>
+    <form id='sendEmail' method='post'>
+      <label>Name</label>
+      <input id='name' name='name' type='text' />
+      <label>E-mail</label>
+      <input id='email' name='email' type='email' />
+      <label>Telephone</label>
+      <input id='telephone' name='telephone' type='text' />
+      <textarea id='comments' name='comments'></textarea>
+      <button id='submit' type='submit'>Submit</button>
+      <input id='submitted' name='submitted' type='hidden' value='true' />
+    </form>
+    <div class='clearing'></div>
+  </body>
 </html>
