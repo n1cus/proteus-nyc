@@ -12,20 +12,38 @@
     %script{:src => 'javascripts/submitform.js'}     
     %script{:src => 'javascripts/apps.js'}
   %body
+    %header
+      %h1 Proteus NYC
+    
+    %section
+
+    
+      / %h2 Licensed by the Department of State. 
+      / %h3 Bonded and fully insured.
 
 
-    %form{:method => "post", :id => "sendEmail"}
-      %label Name
-      %input{:type => "text", :name => "name", :id => "name"}
+      %form{:method => "post", :id => "sendEmail"}
+        %label Name
+        %input{:type => "text", :name => "name", :id => "name"}
 
-      %label E-mail
-      %input{:type => "email", :name => "email", :id => "email"}
+        %label E-mail
+        %input{:type => "email", :name => "email", :id => "email"}
 
-      %label Telephone
-      %input{:type => "text", :name => "telephone", :id => "telephone"}
+        %label Telephone
+        %input{:type => "text", :name => "telephone", :id => "telephone"}
 
-      %textarea{:name => "comments", :id => "comments"}
-      
-      %button{:type => "submit", :id => "submit"} Submit
-      %input{:type => "hidden", :name => "submitted", :id => "submitted", :value => "true"}
-    .clearing
+        %textarea{:name => "comments", :id => "comments"}
+        
+        %button{:type => "submit", :id => "submit"} Submit
+        %input{:type => "hidden", :name => "submitted", :id => "submitted", :value => "true"}
+      .clearing
+
+
+
+
+      %aside
+        %address
+          160 Pearl Street, Suite 610
+          %br
+          New York, NY 10005
+        %span (212) 248-2166

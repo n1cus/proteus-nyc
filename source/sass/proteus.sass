@@ -1,3 +1,39 @@
 @import 'reset.sass'
 @import 'colors.sass'
 @import 'mixins.sass'
+
+// html, body
+//   height: 100%
+body
+  background: $yellow
+  border-top: 100px solid $yellow
+
+
+  header
+   
+    h1
+      background: url('../images/proteus.png') no-repeat center center
+      height: 180px
+      left: 50%
+      margin-left: -61px
+      position: absolute
+      text-indent: -30000px
+      top: 12px
+      width: 132px
+
+  section
+    background: white
+    border: 1px solid $blue
+    margin: 0 auto
+    min-width: 900px
+    width: 90%
+    // height: 100%
+
+  form
+    label
+    input
+      @include transition(all, 0.8s)
+
+    textarea
+      @extend input
+    button

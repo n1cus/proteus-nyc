@@ -13,17 +13,32 @@
     <script src='javascripts/apps.js'></script>
   </head>
   <body>
-    <form id='sendEmail' method='post'>
-      <label>Name</label>
-      <input id='name' name='name' type='text' />
-      <label>E-mail</label>
-      <input id='email' name='email' type='email' />
-      <label>Telephone</label>
-      <input id='telephone' name='telephone' type='text' />
-      <textarea id='comments' name='comments'></textarea>
-      <button id='submit' type='submit'>Submit</button>
-      <input id='submitted' name='submitted' type='hidden' value='true' />
-    </form>
-    <div class='clearing'></div>
+    <header>
+      <h1>Proteus NYC</h1>
+    </header>
+    <section>
+      <!-- %h2 Licensed by the Department of State. -->
+      <!-- %h3 Bonded and fully insured. -->
+      <form id='sendEmail' method='post'>
+        <label>Name</label>
+        <input id='name' name='name' type='text' />
+        <label>E-mail</label>
+        <input id='email' name='email' type='email' />
+        <label>Telephone</label>
+        <input id='telephone' name='telephone' type='text' />
+        <textarea id='comments' name='comments'></textarea>
+        <button id='submit' type='submit'>Submit</button>
+        <input id='submitted' name='submitted' type='hidden' value='true' />
+      </form>
+      <div class='clearing'></div>
+      <aside>
+        <address>
+          160 Pearl Street, Suite 610
+          <br />
+          New York, NY 10005
+        </address>
+        <span>(212) 248-2166</span>
+      </aside>
+    </section>
   </body>
 </html>

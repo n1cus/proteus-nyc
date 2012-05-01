@@ -1,0 +1,60 @@
+/* CSS RESET. standardizes cross-browser rendering on common elements, neutralizing browsers' built-in stylesheets. */
+body, div, dl, dt, dd, ul, ol, li, h1, h2, h3, h4, h5, h6, pre, form, fieldset, input, body form textarea, textarea, p, blockquote, th, td, iframe {
+  margin: 0;
+  padding: 0; }
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0; }
+
+fieldset, img {
+  border: 0; }
+
+address, caption, cite, code, dfn, em, strong, th, var {
+  font-style: normal; }
+
+ol, ul {
+  list-style: none; }
+
+caption, th {
+  text-align: left; }
+
+h1, h2, h3, h4, h5, h6 {
+  font-size: 100%;
+  font-weight: normal; }
+
+q:before, q:after {
+  content: ""; }
+
+abbr, acronym {
+  border: 0; }
+
+a, img a {
+  border: 0 none;
+  margin: 0;
+  padding: 0; }
+
+/* End RESET. */
+body {
+  background: #f2c058;
+  border-top: 100px solid #f2c058; }
+  body header h1 {
+    background: url("../images/proteus.png") no-repeat center center;
+    height: 180px;
+    left: 50%;
+    margin-left: -61px;
+    position: absolute;
+    text-indent: -30000px;
+    top: 12px;
+    width: 132px; }
+  body section {
+    background: white;
+    border: 1px solid #405565;
+    margin: 0 auto;
+    min-width: 900px;
+    width: 90%; }
+  body form input, body form textarea {
+    transition: all 0.8s;
+    -moz-transition: all 0.8s;
+    -webkit-transition: all 0.8s;
+    -o-transition: all 0.8s; }
