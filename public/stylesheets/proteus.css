@@ -35,9 +35,20 @@ a, img a {
   padding: 0; }
 
 /* End RESET. */
+@font-face {
+  font-family: "MuseoSans-500";
+  src: url("../fonts/2245E7_0_0.eot");
+  src: url("../fonts/2245E7_0_0.eot?#iefix") format("embedded-opentype"), url("../fonts/2245E7_0_0.woff") format("woff"), url("../fonts/2245E7_0_0.ttf") format("truetype"); }
+
+@font-face {
+  font-family: "MuseoSans-500Italic";
+  src: url("../fonts/2245E7_1_0.eot");
+  src: url("../fonts/2245E7_1_0.eot?#iefix") format("embedded-opentype"), url("../fonts/2245E7_1_0.woff") format("woff"), url("../fonts/2245E7_1_0.ttf") format("truetype"); }
+
 body {
   background: #f2c058;
-  border-top: 100px solid #f2c058; }
+  border-top: 100px solid #f2c058;
+  font-family: "MuseoSans-500"; }
   body header h1 {
     background: url("../images/proteus.png") no-repeat center center;
     height: 180px;
