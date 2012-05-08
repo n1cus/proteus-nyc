@@ -19,6 +19,7 @@ body
   background: $yellow
   border-top: 100px solid $yellow
   font-family: 'MuseoSans-500'
+  font-size: 12px
 
   header
    
@@ -38,13 +39,29 @@ body
     margin: 0 auto
     min-width: 900px
     width: 90%
-    // height: 100%
 
-  form
-    label
-    input
-      @include transition(all, 0.8s)
+    aside
+      width: 210px
+      h1
+      p
+      a
+      address
 
-    textarea
-      @extend input
-    button
+
+      form
+        label
+        input
+          @include transition(all, 0.8s)
+
+        textarea
+          @extend input
+        button
+
+    #wrapper
+      %article
+        h1
+        p
+
+
+
+

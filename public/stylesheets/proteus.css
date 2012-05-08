@@ -48,7 +48,8 @@ a, img a {
 body {
   background: #f2c058;
   border-top: 100px solid #f2c058;
-  font-family: "MuseoSans-500"; }
+  font-family: "MuseoSans-500";
+  font-size: 12px; }
   body header h1 {
     background: url("../images/proteus.png") no-repeat center center;
     height: 180px;
