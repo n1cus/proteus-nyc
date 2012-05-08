@@ -20,35 +20,39 @@
       %aside
         %h1 Contact Us
 
-        %p E.
-        %a{:href => "mailto:info@proteusnyc.com"} info@proteusnyc.com
+        %p 
+          %small E.
+          %a{:href => "mailto:info@proteusnyc.com"} info@proteusnyc.com
 
-        %p T.
-        (212) 248-2166    
+        %p 
+          %small T.
+          (212) 248-2166    
 
         %address          
-          160 Pearl Street, Suite 610
+          160 Pearl Street, 
+          %br
+          Suite 610
           %br          
           New York, NY 10005
 
         %form{:method => "post", :id => "sendEmail"}
-          %label Name
-          %input{:type => "text", :name => "name", :id => "name"}
+          / %label Name
+          %input{:type => "text", :name => "name", :id => "name", :placeholder => "Name"}
 
-          %label E-mail
-          %input{:type => "email", :name => "email", :id => "email"}
+          / %label E-mail
+          %input{:type => "email", :name => "email", :id => "email", :placeholder => "E-mail"}
 
-          %label Telephone
-          %input{:type => "text", :name => "telephone", :id => "telephone"}
+          / %label Telephone
+          %input{:type => "text", :name => "telephone", :id => "telephone", :placeholder => "Telephone"}
 
-          %textarea{:name => "comments", :id => "comments"}
-          
+          %textarea{:name => "comments", :id => "comments", :placeholder => "Comments"}
+          %img{:src => "images/crown_blue.png"}
           %button{:type => "submit", :id => "submit"} Submit
           %input{:type => "hidden", :name => "submitted", :id => "submitted", :value => "true"}
         .clearing
 
       #wrapper
-        %article
+        %article.first_one
           %h1 Executive Protection
           %p Corporate executives, dignitaries, celebrities, and other high-profile individuals face a number of threats including kidnapping, criminal assault, and terrorist attacks. Proteus Investigations’ highly trained consultants and operational personnel have strong backgrounds as former law enforcement officers within federal agencies, military, and private sector firms, having undertaken assignments in more than 80 countries. Proteus Investigations Executive Protection agents undergo rigorous training in logistics and protective operations, weapons proficiency, emergency medical response, evasive driving, tactical communications, surveillance recognition, and special intelligence.
 
@@ -153,6 +157,23 @@
           %p Proteus Investigations consultants create strategies aimed at preventing a crisis from occurring, identifying people at risk, containing and reducing the negative effects of a crisis, and managing a crisis if deterrence doesn't work.
 
 
+    %footer
+      #container
+        %img{:src => "images/crown_gray.png"}
+        .right
+          %p 
+            %small E.
+            %a{:href => "mailto:info@proteusnyc.com"} info@proteusnyc.com
 
+          %p 
+            %small T.
+            (212) 248-2166    
+
+          %address          
+            160 Pearl Street, Suite 610
+            %br          
+            New York, NY 10005
+
+        %a#sz{:href => "http://www.SzStudios.net", :target => "_blank"} Web by Sz Studios
                 
                     

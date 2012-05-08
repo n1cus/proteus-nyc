@@ -19,30 +19,37 @@
     <section>
       <aside>
         <h1>Contact Us</h1>
-        <p>E.</p>
-        <a href='mailto:info@proteusnyc.com'>info@proteusnyc.com</a>
-        <p>T.</p>
-        (212) 248-2166
+        <p>
+          <small>E.</small>
+          <a href='mailto:info@proteusnyc.com'>info@proteusnyc.com</a>
+        </p>
+        <p>
+          <small>T.</small>
+          (212) 248-2166
+        </p>
         <address>
-          160 Pearl Street, Suite 610
+          160 Pearl Street,
+          <br />
+          Suite 610
           <br />
           New York, NY 10005
         </address>
         <form id='sendEmail' method='post'>
-          <label>Name</label>
-          <input id='name' name='name' type='text' />
-          <label>E-mail</label>
-          <input id='email' name='email' type='email' />
-          <label>Telephone</label>
-          <input id='telephone' name='telephone' type='text' />
-          <textarea id='comments' name='comments'></textarea>
+          <!-- %label Name -->
+          <input id='name' name='name' placeholder='Name' type='text' />
+          <!-- %label E-mail -->
+          <input id='email' name='email' placeholder='E-mail' type='email' />
+          <!-- %label Telephone -->
+          <input id='telephone' name='telephone' placeholder='Telephone' type='text' />
+          <textarea id='comments' name='comments' placeholder='Comments'></textarea>
+          <img src='images/crown_blue.png' />
           <button id='submit' type='submit'>Submit</button>
           <input id='submitted' name='submitted' type='hidden' value='true' />
         </form>
         <div class='clearing'></div>
       </aside>
       <div id='wrapper'>
-        <article>
+        <article class='first_one'>
           <h1>Executive Protection</h1>
           <p>Corporate executives, dignitaries, celebrities, and other high-profile individuals face a number of threats including kidnapping, criminal assault, and terrorist attacks. Proteus Investigations’ highly trained consultants and operational personnel have strong backgrounds as former law enforcement officers within federal agencies, military, and private sector firms, having undertaken assignments in more than 80 countries. Proteus Investigations Executive Protection agents undergo rigorous training in logistics and protective operations, weapons proficiency, emergency medical response, evasive driving, tactical communications, surveillance recognition, and special intelligence.</p>
           <p>Organizations can depend on reliable consulting advice based on thorough risk assessments, results-oriented training and planning, and executive protection services for at-risk individuals around the world.</p>
@@ -132,5 +139,26 @@
         </article>
       </div>
     </section>
+    <footer>
+      <div id='container'>
+        <img src='images/crown_gray.png' />
+        <div class='right'>
+          <p>
+            <small>E.</small>
+            <a href='mailto:info@proteusnyc.com'>info@proteusnyc.com</a>
+          </p>
+          <p>
+            <small>T.</small>
+            (212) 248-2166
+          </p>
+          <address>
+            160 Pearl Street, Suite 610
+            <br />
+            New York, NY 10005
+          </address>
+        </div>
+        <a href='http://www.SzStudios.net' id='sz' target='_blank'>Web by Sz Studios</a>
+      </div>
+    </footer>
   </body>
 </html>

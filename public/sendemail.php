@@ -3,7 +3,7 @@
 <?php
 
 // $mailTo = $_POST['emailTo'];
-$emailTo = "nico@szstudios.net";
+$emailTo = "info@proteusnyc.com";
 $subject = "Contact from Proteus Website";
 $emailFrom = $_POST['email'];
 $comments = <<<MAIL

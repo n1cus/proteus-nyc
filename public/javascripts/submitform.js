@@ -29,7 +29,7 @@ $(document).ready(function(){
    				},
    					function(data){
 						$("#sendEmail").slideUp("normal", function() {				   
-							$("#sendEmail").before('<div id="success"><h2>Thank you.</h2><p><span>✓ </span>We will get back to you shortly.</p></div>');											
+							$("#sendEmail").before('<div id="success"><h2>Thank you.</h2><p><span>✓ </span>We will get back to you <br/>shortly.</p></div>');											
 						});
    					}
 				 );
