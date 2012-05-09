@@ -48,7 +48,7 @@ a, img a {
 body {
   background: #f2c058;
   border-top: 100px solid #f2c058;
-  color: #798895;
+  color: #535d67;
   font-family: "MuseoSans-500";
   font-size: 12px; }
   body header h1 {
@@ -106,7 +106,7 @@ body {
         -moz-border-radius: 2px;
         -webkit-border-radius: 2px;
         border-radius: 2px;
-        color: #798895;
+        color: #535d67;
         margin: -2px 0 0 -3px;
         padding: 2px 3px;
         text-decoration: none; }
@@ -125,7 +125,7 @@ body {
         -webkit-transition: all 0.8s;
         -o-transition: all 0.8s;
         background: #909ca5;
-        border: 1px solid #798895;
+        border: 1px solid #535d67;
         color: white;
         margin-bottom: 10px;
         padding: 3px 5px;
@@ -152,7 +152,7 @@ body {
         -webkit-transition: all 0.8s;
         -o-transition: all 0.8s;
         background: #f2c058;
-        border: 1px solid #798895;
+        border: 1px solid #535d67;
         color: #405565;
         padding: 3px 0;
         text-transform: uppercase;
@@ -160,9 +160,9 @@ body {
         body section aside form button:hover {
           background: #f6d287; }
         body section aside form button:active {
-          -moz-box-shadow: #798895 0 0 3px;
-          -webkit-box-shadow: #798895 0 0 3px;
-          box-shadow: #798895 0 0 3px; }
+          -moz-box-shadow: #535d67 0 0 3px;
+          -webkit-box-shadow: #535d67 0 0 3px;
+          box-shadow: #535d67 0 0 3px; }
       body section aside #success h2 {
         color: #405565;
         font-size: 14px;
@@ -172,37 +172,55 @@ body {
     body section #wrapper {
       border-left: 1px solid #909ca5;
       margin-left: 210px;
+      min-height: 580px;
       padding: 0 50px; }
-      body section #wrapper article {
+      body section #wrapper ul.tabs {
+        padding-top: 140px;
         border-bottom: 1px solid #cbcbcb;
+        margin-bottom: 25px;
+        padding-bottom: 25px; }
+        body section #wrapper ul.tabs li {
+          font-size: 12px;
+          text-transform: uppercase;
+          padding: 2px 0 0 35px;
+          margin: 0 2px; }
+          body section #wrapper ul.tabs li a {
+            transition: all 0.8s;
+            -moz-transition: all 0.8s;
+            -webkit-transition: all 0.8s;
+            -o-transition: all 0.8s;
+            color: #909ca5;
+            text-decoration: none; }
+          body section #wrapper ul.tabs li.active {
+            background: url("../images/crown_blue.png") no-repeat left top; }
+            body section #wrapper ul.tabs li.active a {
+              color: #f2c058;
+              font-size: 14px; }
+          body section #wrapper ul.tabs li:hover a {
+            color: #f2c058; }
+      body section #wrapper .tab_container .tab_content {
         margin-bottom: 35px;
         padding-bottom: 35px; }
-        body section #wrapper article:last-child {
-          border-bottom: 0 none;
-          margin-bottom: 0;
-          padding-bottom: 60px; }
-        body section #wrapper article.first_one {
-          padding-top: 140px; }
-        body section #wrapper article h1 {
+        body section #wrapper .tab_container .tab_content h1 {
           color: #405565;
           font-size: 16px;
           letter-spacing: 1px;
           text-transform: uppercase; }
-        body section #wrapper article p {
+        body section #wrapper .tab_container .tab_content p {
           text-align: justify;
           margin-top: 18px; }
-        body section #wrapper article ul {
+        body section #wrapper .tab_container .tab_content ul {
           margin: 18px 0 0 18px; }
-          body section #wrapper article ul li {
+          body section #wrapper .tab_container .tab_content ul li {
             background: url("../images/crown_yellow.png") no-repeat left top;
             margin-bottom: 7px;
             padding-left: 30px; }
-            body section #wrapper article ul li:last-child {
+            body section #wrapper .tab_container .tab_content ul li:last-child {
               margin-bottom: 0; }
-            body section #wrapper article ul li h2 {
+            body section #wrapper .tab_container .tab_content ul li h2 {
               color: #405565;
               font-size: 14px; }
-            body section #wrapper article ul li p {
+            body section #wrapper .tab_container .tab_content ul li p {
               margin-top: 0; }
   body footer {
     background: #405565;

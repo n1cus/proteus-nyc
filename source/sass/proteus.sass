@@ -131,36 +131,56 @@ body
     #wrapper
       border-left: 1px solid $light_gray
       margin-left: 210px
+      min-height: 580px
       padding: 0 50px
-      article
-        border-bottom: 1px solid #cbcbcb
-        margin-bottom: 35px
-        padding-bottom: 35px
-        &:last-child
-          border-bottom: 0 none
-          margin-bottom: 0
-          padding-bottom: 60px
-        &.first_one
-          padding-top: 140px
 
-        h1
-          @include common_heading
-        p
-          text-align: justify
-          margin-top: 18px
-        ul
-          margin: 18px 0 0 18px
-          li
-            background: url('../images/crown_yellow.png') no-repeat left top
-            margin-bottom: 7px
-            padding-left: 30px
-            &:last-child
-              margin-bottom: 0
-            h2
-              color: $blue
+      ul.tabs
+        padding-top: 140px
+        border-bottom: 1px solid #cbcbcb
+        margin-bottom: 25px
+        padding-bottom: 25px
+        li
+          font-size: 12px
+          text-transform: uppercase
+          padding: 2px 0 0 35px
+          margin: 0 2px
+          a
+            @include transition(all, 0.8s)
+            color: $light_gray
+            text-decoration: none            
+          &.active
+            background: url('../images/crown_blue.png') no-repeat left top
+            a
+              color: $yellow
               font-size: 14px
-            p
-              margin-top: 0
+          &:hover
+            a
+              color: $yellow
+
+      .tab_container
+        .tab_content
+          // border-bottom: 1px solid #cbcbcb
+          margin-bottom: 35px
+          padding-bottom: 35px        
+
+          h1
+            @include common_heading
+          p
+            text-align: justify
+            margin-top: 18px
+          ul
+            margin: 18px 0 0 18px
+            li
+              background: url('../images/crown_yellow.png') no-repeat left top
+              margin-bottom: 7px
+              padding-left: 30px
+              &:last-child
+                margin-bottom: 0
+              h2
+                color: $blue
+                font-size: 14px
+              p
+                margin-top: 0
 
 
   footer
