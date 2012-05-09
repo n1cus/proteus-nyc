@@ -16,7 +16,7 @@
 
 
 body
-  background: $yellow
+  background: $blue
   border-top: 100px solid $yellow
   color: $gray
   font-family: 'MuseoSans-500'
@@ -34,11 +34,11 @@ body
       width: 132px
 
   section
-    @include rounded-uneven(3px, 3px, 0, 0)
+    @include rounded(3px)
     background: white
     border: 1px solid $blue
     border-bottom: 0 none
-    margin: 0 auto
+    margin: -10px auto 0
     min-width: 900px
     padding: 8px 0
     width: 80%
@@ -46,7 +46,6 @@ body
 
     p
       line-height: 1.4
-
 
     aside
       float: left
@@ -132,7 +131,7 @@ body
       border-left: 1px solid $light_gray
       margin-left: 210px
       min-height: 580px
-      padding: 0 50px
+      padding: 0 40px
 
       ul.tabs
         border-bottom: 1px solid #cbcbcb
@@ -160,9 +159,17 @@ body
 
       .tab_container
         .tab_content
-          // border-bottom: 1px solid #cbcbcb
           margin-bottom: 35px
           padding-bottom: 35px        
+
+          img
+            @include rounded(2px)
+            float: left
+            padding: 3px
+            border: 1px solid #cbcbcb
+            margin: 15px 20px 15px 0
+          .text
+            margin-left: 218px
 
           h1
             @include common_heading

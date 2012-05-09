@@ -46,7 +46,7 @@ a, img a {
   src: url("../fonts/2245E7_1_0.eot?#iefix") format("embedded-opentype"), url("../fonts/2245E7_1_0.woff") format("woff"), url("../fonts/2245E7_1_0.ttf") format("truetype"); }
 
 body {
-  background: #f2c058;
+  background: #405565;
   border-top: 100px solid #f2c058;
   color: #535d67;
   font-family: "MuseoSans-500";
@@ -61,22 +61,13 @@ body {
     top: 12px;
     width: 132px; }
   body section {
-    -webkit-border-top-left-radius: 3px;
-    -webkit-border-top-right-radius: 3px;
-    -webkit-border-bottom-right-radius: 0;
-    -webkit-border-bottom-left-radius: 0;
-    -moz-border-radius-topleft: 3px;
-    -moz-border-radius-topright: 3px;
-    -moz-border-radius-bottomright: 0;
-    -moz-border-radius-bottomleft: 0;
-    border-top-left-radius: 3px;
-    border-top-right-radius: 3px;
-    border-bottom-right-radius: 0;
-    border-bottom-left-radius: 0;
+    -moz-border-radius: 3px;
+    -webkit-border-radius: 3px;
+    border-radius: 3px;
     background: white;
     border: 1px solid #405565;
     border-bottom: 0 none;
-    margin: 0 auto;
+    margin: -10px auto 0;
     min-width: 900px;
     padding: 8px 0;
     width: 80%; }
@@ -173,7 +164,7 @@ body {
       border-left: 1px solid #909ca5;
       margin-left: 210px;
       min-height: 580px;
-      padding: 0 50px; }
+      padding: 0 40px; }
       body section #wrapper ul.tabs {
         border-bottom: 1px solid #cbcbcb;
         height: 108px;
@@ -202,6 +193,16 @@ body {
       body section #wrapper .tab_container .tab_content {
         margin-bottom: 35px;
         padding-bottom: 35px; }
+        body section #wrapper .tab_container .tab_content img {
+          -moz-border-radius: 2px;
+          -webkit-border-radius: 2px;
+          border-radius: 2px;
+          float: left;
+          padding: 3px;
+          border: 1px solid #cbcbcb;
+          margin: 15px 20px 15px 0; }
+        body section #wrapper .tab_container .tab_content .text {
+          margin-left: 218px; }
         body section #wrapper .tab_container .tab_content h1 {
           color: #405565;
           font-size: 16px;
