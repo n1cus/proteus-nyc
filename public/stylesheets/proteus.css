@@ -175,15 +175,16 @@ body {
       min-height: 580px;
       padding: 0 50px; }
       body section #wrapper ul.tabs {
-        padding-top: 140px;
         border-bottom: 1px solid #cbcbcb;
+        height: 108px;
         margin-bottom: 25px;
-        padding-bottom: 25px; }
+        padding-bottom: 25px;
+        padding-top: 140px; }
         body section #wrapper ul.tabs li {
           font-size: 12px;
-          text-transform: uppercase;
+          margin: 0 2px;
           padding: 2px 0 0 35px;
-          margin: 0 2px; }
+          text-transform: uppercase; }
           body section #wrapper ul.tabs li a {
             transition: all 0.8s;
             -moz-transition: all 0.8s;
