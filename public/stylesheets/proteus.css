@@ -226,6 +226,7 @@ body {
               margin-top: 0; }
   body footer {
     background: #405565;
+    clear: both;
     padding-bottom: 22px; }
     body footer #container {
       color: white;
