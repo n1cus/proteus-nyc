@@ -60,6 +60,14 @@ body {
     text-indent: -30000px;
     top: 12px;
     width: 132px; }
+  body header h2 {
+    text-shadow: 1px 1px 0 #f8db9f;
+    position: absolute;
+    color: #405565;
+    font-size: 23px;
+    top: 48px;
+    left: 50%;
+    margin-left: 307px; }
   body section {
     -moz-border-radius: 3px;
     -webkit-border-radius: 3px;
