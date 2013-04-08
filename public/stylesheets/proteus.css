@@ -61,13 +61,22 @@ body {
     top: 12px;
     width: 132px; }
   body header h2 {
-    text-shadow: 1px 1px 0 #f8db9f;
-    position: absolute;
     color: #405565;
     font-size: 23px;
-    top: 48px;
     left: 50%;
-    margin-left: 307px; }
+    margin-left: 316px;
+    position: absolute;
+    text-shadow: 1px 1px 0 #f6d591;
+    top: 48px; }
+  body header h3 {
+    color: #405565;
+    font-size: 19px;
+    left: 50%;
+    margin-left: -487px;
+    position: absolute;
+    text-shadow: 1px 1px 0 #f6d591;
+    top: 51px;
+    font-style: italic; }
   body section {
     -moz-border-radius: 3px;
     -webkit-border-radius: 3px;
