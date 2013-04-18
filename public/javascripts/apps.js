@@ -1,5 +1,4 @@
-$(function(){
-  
+$(function(){  
   //TABS
   //Default Action
   $(".tab_content").hide(); //Hide all content
