@@ -1,0 +1,65 @@
+#locations-content
+  background: $brown
+  color: white
+  padding: 60px 0
+  h2.title-xl
+    color: white
+    @media (min-width: 768px) and (max-width: 1080px)
+      font-size: 70px
+    @media (min-width: 768px) and (max-width: 850px)
+      font-size: 60px
+
+  .pic
+    position: relative
+    img
+      position: relative
+    &:before
+      height: 400%
+      top: -150%
+      content: ""
+      border-left: 1px solid white
+      position: absolute
+      @include rotate(-53)
+      left: 50%
+      z-indez: -1
+
+  h3
+    font-family: 'Cormorant', serif
+    margin-top: 15px
+    font-size: 30px
+    text-transform: uppercase
+    padding-left: 40px
+    background: url(../images/icon-location-black.svg) no-repeat left 2px
+
+  img
+    display: block
+    height: auto
+    width: 100%
+
+
+  @media (min-width: 768px)
+    .location
+      + .location
+        margin-top: 60px
+        margin-bottom: -50%
+        h3
+          background-image: url(../images/icon-location-brown.svg)
+
+
+  @media (max-width: 767px)
+    .location
+      max-width: 80%
+      margin-bottom: 50px
+      + .location
+        margin-bottom: 0
+      &:first-child
+        margin-left: 20%
+
+      h3
+        font-size: 24px
+        background-size: 24px auto
+
+    .col-sm-6:last-child
+      h3
+        i
+          display: block

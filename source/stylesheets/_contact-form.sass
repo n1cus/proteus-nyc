@@ -1,0 +1,141 @@
+form.contact-form
+
+  .group        
+    margin-bottom: 25px
+    position: relative
+    &.fade
+      opacity: 0.55
+
+  label
+    text-transform: uppercase
+    font-weight: 500
+    position: absolute
+    top: 10px
+    font-size: 13px
+    transition: all 0.15s ease
+    i
+      font-weight: 400
+  
+  input, textarea, select
+    @include box-sizing
+    @include appearance-none
+    transition: all 0.15s ease
+    background: transparent no-repeat right center
+    border-radius: 0
+    border: 1px solid $brown
+    border-width: 0 0 1px
+    color: white
+    display: block
+    font-family: 'Montserrat', sans-serif
+    font-weight: 500
+    font-size: 16px
+    padding: 15px 0 5px
+    width: 100%
+    @media (max-width: 767px)
+      font-size: 16px
+    &.error
+      border-color: $error
+      + label
+        color: $error
+    &:focus, &.focus
+      border-color: $orange
+      outline: 0 none
+      + label
+        top: 0
+        font-size: 11px
+        color: $orange
+
+    &[disabled="disabled"]
+      cursor: default
+      pointer-events: none
+      opacity: 0.6
+      + label
+        opacity: 0.6
+
+  input, textarea
+    &.focus:not(:focus)
+      color: $orange
+
+  input[type=number]
+    -moz-appearance: textfield
+  input::-webkit-outer-spin-button, input::-webkit-inner-spin-button
+    -webkit-appearance: none
+
+  #date
+    background-image: url(../images/icon-calendar.svg)
+    &:focus, &.focus
+      background-image: url(../images/icon-calendar-focus.svg)
+    &:not(.focus)
+      color: transparent
+
+  #time
+    background-image: url(../images/icon-time.svg)
+    &:focus, &.focus
+      background-image: url(../images/icon-time-focus.svg)
+
+  #location
+    background-image: url(../images/icon-location.svg)
+    &:focus, &.focus
+      background-image: url(../images/icon-location-focus.svg)
+      
+  select
+    font-size: 13px
+    text-transform: uppercase
+    background-image: url(../images/icon-select.svg)
+    &.focus
+      background-image: url(../images/icon-select-focus.svg)
+      color: $orange
+
+  textarea
+    min-height: 140px
+  
+
+  span.error
+    color: $error
+    margin-top: 3px
+    display: block
+    text-align: left
+
+  .write-in
+    display: none
+
+
+  .btn
+    &:focus
+      outline: 0 none
+    &.sending
+      background: $orange
+      border-color: $orange
+      font-style: italic
+    &.sent
+      color: white
+      background: $success
+      border-color: rgba($success, 0.92)
+      &:after
+        border-color: $success
+    &[disabled="disabled"], &.sending, &.sent         
+      cursor: default
+      pointer-events: none
+
+
+  p.success
+    border: 2px solid $success
+    padding: 12px
+    background: rgba($success, 0.1)
+    color: $success
+    line-height: 1.2
+    text-align: center
+    font-size: 18px
+
+
+.daterangepicker
+  .calendar-table  
+    color: black
+    td.active
+      background: $brown
+
+
+
+
+
+

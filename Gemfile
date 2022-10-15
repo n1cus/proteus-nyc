@@ -1,11 +1,9 @@
-source 'http://rubygems.org'
+source 'https://rubygems.org'
 
-gem 'guard', '0.9.4'
-gem 'guard-coffeescript'
-gem "therubyracer", "~> 0.11.4", require: 'v8'
-gem 'guard-haml'
-gem 'haml'
-gem 'guard-sass'
-gem 'sass'
-gem 'rake'
+gem 'middleman', '~> 4.4'
+gem 'middleman-autoprefixer', '~> 3.0'
+gem 'tzinfo-data', platforms: [:mswin, :mingw, :jruby, :x64_mingw]
+gem 'wdm', '~> 0.1', platforms: [:mswin, :mingw, :x64_mingw]
 
+# Temporary fix for https://github.com/middleman/middleman/issues/2569
+gem 'haml', '~> 5.0'

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <%= partial 'partials/_google-analytics.html' %>
+
+    <meta charset="utf-8">
+    <meta name="author" content="Sz Studios">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <title><%= current_page.data.title%>Proteus NYC</title>
+    <meta name="description" content="Our executive team is headed by former military and law enforcement professionals with decades of combined experience.">
+    
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Poppins:wght@500&display=swap" rel="stylesheet">
+    <%= stylesheet_link_tag "https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" %>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicons/favicon-16x16.png">
+    <link rel="manifest" href="/images/favicons/site.webmanifest">
+    <link rel="mask-icon" href="/images/favicons/safari-pinned-tab.svg" color="#4b5f71">
+    <link rel="shortcut icon" href="/images/favicons/favicon.ico">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="msapplication-config" content="/images/favicons/browserconfig.xml">
+    <meta name="theme-color" content="#ffffff">
+    
+    <%= stylesheet_link_tag "proteus" %>
+
+    <!-- Facebook Share -->
+    <meta property="og:url"                content="https://proteusnyc.com" />
+    <meta property="og:type"               content="company" />
+    <meta property="og:title"              content="Proteus NYC" />
+    <meta property="og:description"        content="Our executive team is headed by former military and law enforcement professionals with decades of combined experience." />
+    <meta property="og:image"              content="https://proteusnyc.com/images/fb-share.jpg" />
+
+    <%= javascript_include_tag "vendor/jquery-2.1.1" %>
+    <%= javascript_include_tag "vendor/jquery.easing.1.3" %>
+    <%= javascript_include_tag "vendor/jquery.nav" %>
+    <%= javascript_include_tag "vendor/jquery.stellar.min" %>
+    <%= javascript_include_tag "vendor/jquery.waypoints.min" %>
+    <%= javascript_include_tag "vendor/wow.min" %>
+    <script src="https://cdn.jsdelivr.net/gh/dixonandmoe/rellax@master/rellax.min.js"></script>
+
+    <!-- Datepicker -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/momentjs/latest/moment.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css" />
+
+    <%= yield_content :head %>
+
+    <%= javascript_include_tag "apps" %>
+    <%= javascript_include_tag "submitform" %>
+  </head>
+  <body id="<%=current_page.data.pageId%>">
+    <%= partial 'partials/_header.haml' %>
+    <%= yield %>
+    <%= partial 'partials/_footer.haml' %>
+  </body>
+</html>

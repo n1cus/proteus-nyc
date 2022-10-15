@@ -1,0 +1,68 @@
+#gallery-content
+  ul.three
+    @media (min-width: 650px)
+      display: grid
+      grid-template-columns: 1fr 1fr
+    @media (min-width: 768px)
+      grid-template-columns: 1fr 1fr 1fr
+    > li
+      background-color: $brown
+      color: white
+      aspect-ratio: 1
+      display: flex
+      justify-content: center
+      align-items: center
+      flex-direction: column
+      &.let-us
+        padding: 30px
+        align-items: flex-start
+        .title-lg
+          @media (max-width: 1260px)
+            font-size: 50px
+        .btn
+          border-color: white
+
+    a
+      color: white
+
+  img
+    display: block
+    height: 100%
+    object-fit: cover
+    width: 100%
+
+  ul.four
+    display: grid
+    grid-template-columns: 1fr 1fr
+    flex: 2
+    > li
+      aspect-ratio: 1
+      display: flex
+      justify-content: center
+      align-items: center
+      flex-direction: column
+      overflow: hidden
+      &.wide
+        grid-column: span 2
+        aspect-ratio: 2
+      &.tall
+        grid-row: span 2
+        aspect-ratio: 0.5
+    a.full
+      display: flex
+      justify-content: center
+      align-items: center
+      flex: 2
+      width: 100%
+      transition: all 0.15s
+
+      i
+        font-size: 40px
+
+  a.image-link
+    cursor: zoom-in
+    transition: all 0.2s
+    &:hover
+      transform: scale(1.06)
+      // opacity: 0.75
+

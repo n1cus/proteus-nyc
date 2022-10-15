@@ -1,0 +1,100 @@
+.anchor#events
+  @media (min-width: 1001px)
+    margin-top: -180px
+    padding-top: 180px
+  @media (min-width: 768px) and (max-width: 1000px)
+    margin-top: -140px
+    padding-top: 140px
+  @media (min-width: 768px) and (max-width: 850px)
+    margin-top: -60px
+    padding-top: 60px
+
+
+#events-content
+  position: relative
+  padding-bottom: 60px
+  z-index: 1
+
+  .bkg
+    background: url(../images/catering.jpg) no-repeat center center
+    background-size: cover
+    height: 100%
+    position: absolute
+    width: 70%
+    z-index: 0
+    &:before
+      height: 50%
+      top: 0
+    &:after
+      @include rotate(180)
+      bottom: 0
+    &:before, &:after
+      @include gradient(black, rgba(black, 0))
+      content: ""
+      height: 35%
+      position: absolute
+      width: 100%
+      background-color: transparent
+
+
+  ul
+    li
+      border-top: 1px solid $brown
+      font-family: 'Cormorant', serif
+      font-size: 24px
+      padding: 10px 0
+      text-transform: uppercase
+      i
+        color: $brown
+      small
+        display: block
+        font-family: 'Montserrat', sans-serif
+        font-size: 55%
+        font-style: italic
+
+  .right
+    text-align: right
+
+  .right, .left
+    position: relative
+    z-index: 1
+  
+  .flex
+    img
+      display: inline-block
+      max-width: 100%
+      height: auto
+    @media (min-width: 768px)
+      display: flex
+      justify-content: space-between
+      ul
+        max-width: 350px
+      .right
+        max-width: 66%
+        order: 2
+        flex: 2
+        margin-top: -100px
+        ul
+          display: inline-block
+          margin-bottom: 50px
+      .left
+        align-self: flex-end    
+
+
+    @media (min-width: 768px) and (max-width: 1000px)
+      .right
+        margin-top: -60px
+
+    @media (min-width: 768px) and (max-width: 850px)
+      .right
+        margin-top: 20px
+
+  @media (max-width: 767px)
+    .flex
+      margin-top: 40px
+    .bkg
+      opacity: 0.65
+
+
+
+

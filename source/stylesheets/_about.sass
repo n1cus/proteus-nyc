@@ -1,0 +1,42 @@
+#about-us-content
+  background: black
+  position: relative
+  
+
+  .pic
+    position: relative
+    z-index: 3
+    img
+      position: relative
+    &:before
+      height: 150%
+      top: -25%
+      content: ""
+      border-left: 1px solid $brown
+      position: absolute
+      @include rotate(45)
+      left: 50%
+      z-indez: -1
+
+  .flex
+    @media (min-width: 768px)
+      display: flex
+      justify-content: space-between
+      .pic
+        order: 2
+        max-width: 50%
+
+      .text
+        max-width: 50%
+        margin-right: 40px
+
+
+    img
+      display: block
+      height: auto
+      margin-bottom: 25px
+      max-width: 100%
+      @media (max-width: 767px)
+        margin-bottom: -25px
+
+

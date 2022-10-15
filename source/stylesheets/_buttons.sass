@@ -1,0 +1,54 @@
+a, button
+  &.btn
+    &:not(.btn-sm)
+      @include appearance-none
+      @include box-sizing
+      @include transition
+      background: transparent
+      border: 1px solid $brown
+      border-radius: 2px
+      cursor: pointer
+      display: inline-block
+      padding: 8px 24px
+      text-align: center
+      overflow: hidden
+      position: relative
+      span:after
+        @include angle-right
+        margin-left: 8px
+
+      > *
+        display: inline-block
+        vertical-align: middle
+        position: relative
+        z-index: 2
+      
+      &:before
+        @include rotate(6)
+        @include transition(all 0.4s ease)
+        background: darken($brown, 10%)
+        content: ""
+        height: 200%
+        left: -103%
+        position: absolute
+        top: -50%
+        width: 100%
+        z-index: 1
+      &:hover
+        box-shadow: 0 0 10px rgba($brown, 0.75)
+        transform: scale(1.01)
+        color: white        
+        &:before
+          @include rotate(0)
+          left: 0
+
+
+      &.block
+        display: block
+        width: 100%
+        padding: 12px
+
+      &.fill
+        background: $brown
+        color: white
+
