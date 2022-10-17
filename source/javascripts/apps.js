@@ -99,16 +99,8 @@ $(document).ready(function(){
     });
   });
 
-  var rellax = new Rellax('.rellax', {
-    speed: -2,
-    center: false,
-    wrapper: null,
-    round: true,
-    vertical: true,
-    horizontal: false
-  });
 
- 
+
 
 
 
@@ -126,16 +118,6 @@ $(document).ready(function(){
 
 
 
-  $(window).scroll(function() {
-    var windowWidth = $(window).width();
-    if ( ($(window).scrollTop() > 70) && (windowWidth >= 768 )) {
-      $('header#header').addClass('bkg');
-    }
-    else {
-      $('header#header').removeClass('bkg');
-    }  
-  });
-
   // Form
   $('label').prev('input, textarea').blur(function(){
     if($(this).val().length == 0){
@@ -144,45 +126,8 @@ $(document).ready(function(){
       $(this).addClass('focus');
     }
   });
+ 
 
-  $('select').change(function(){
-    $(this).addClass('focus');
-    if ($('option.other').is(':selected')) {
-      $('.write-in').slideDown();
-    } else {
-      $('.write-in').slideUp();
-      $('.write-in input').val('').removeClass('focus');
-    }
-  });
-  
-  // Datepicker
-  // Single Datepicker
-  $('input.singledatepicker').daterangepicker({
-    // autoUpdateInput: false,
-    singleDatePicker: true,
-    showDropdowns: true,
-    minYear: 2022,
-    maxYear: parseInt(moment().format('YYYY'),10)
-    }, function(start, end, label) {
-  });
-
-  $('.ajax-popup-link').magnificPopup({
-    type: 'ajax'
-  });
-  $('.open-popup-link').magnificPopup({
-    type:'inline',
-    midClick: true,
-    callbacks: {
-      open: function () {
-        $('#video video').trigger('play');
-        $('video.logs').trigger('pause');
-      },
-      close: function () {
-        $('#video video').trigger('pause');
-        $('video.logs').trigger('play');
-      }
-    }
-  });
 
 
 

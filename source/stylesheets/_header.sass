@@ -1,8 +1,7 @@
 header#header
   @include transition(all 0.25s ease)
   font-size: 12px
-  left: 0
-  padding: 10px 0
+  left: 0  
   position: fixed
   text-align: center
   top: 0
@@ -10,20 +9,14 @@ header#header
   z-index: 10
   font-family: 'Poppins', sans-serif
   font-weight: 500
-  &.bkg
-    background: rgba(white, 0.9)
-    -webkit-backdrop-filter: blur(4px)
-    backdrop-filter: blur(4px)
+  background: rgba(white, 0.9)
+  -webkit-backdrop-filter: blur(4px)
+  backdrop-filter: blur(4px)
   
   &.scroll
     -webkit-overflow-scrolling: touch
     overflow-y: scroll
-
-  > .wrapper
-    @media (min-width: 768px)
-      display: flex
-      justify-content: space-between
-      align-items: center
+    
 
   a.logo
     @include transition
@@ -33,23 +26,30 @@ header#header
     &:hover
       opacity: 0.85
 
+  .border
+    padding: 10px 0
+    @media (min-width: 768px)
+      display: flex
+      justify-content: space-between
+      align-items: center
+      width: 100%
+      border-bottom: 1px solid $blue
+
   nav
-    text-transform: uppercase
+    text-transform: uppercase    
     font-weight: 500
     ul
       display: flex
-    li
-      padding: 5px 10px
 
-      @media (min-width: 768px) and (max-width: 830px)
-        padding: 5px 2px
-
-      &.active
-        a
-          cursor: default
-          color: $brown
-          &.btn:hover
-            color: white
+      li
+        &.active
+          a
+            cursor: default
+            color: $yellow
+        &:not(.active)
+          a
+            &:hover
+              color: $gray
 
 
   @media (min-width: 768px)
@@ -58,11 +58,12 @@ header#header
       justify-content: space-between
       align-items: center
       nav
-        margin-left: 10px
+        margin-left: 20px
         white-space: nowrap
+        max-width: 70%
+        width: 600px
     nav
-      width: 100%
-      max-width: 720px
+      font-size: 14px
       > ul
         align-items: center
         display: flex
@@ -80,9 +81,7 @@ header#header
   
 
   @media (max-width: 767px)
-    background: rgba(black, 0.5)
-    -webkit-backdrop-filter: blur(4px)
-    backdrop-filter: blur(4px)
+    border-bottom: 1px solid $blue
     nav
       display: none
       padding: 20px 0
@@ -92,14 +91,13 @@ header#header
         flex-direction: column
         li
           padding: 15px 0
-          font-size: 16px
+          font-size: 24px
 
 
     button.lines-button
       display: block
 
     &.nav-is-open
-      background: rgba(black, 0.9)
       nav
         display: flex
         align-items: center

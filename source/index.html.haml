@@ -1,19 +1,29 @@
 %section
   .wrapper
+
     #hero
       %h1.title-lg.rellax{"data-rellax-speed" => "0"}
         Our executive team is headed by former military and law enforcement professionals with decades of combined experience.
 
 
+  .banner.parallax{:"data-stellar-background-ratio" => "0.85"}
+  .wrapper
       
     .anchor#about-us
     #about-us-content
-      %h2.title-xl About Us
-      %p
-        Fast, efficient, and honest, 
-        %strong Proteus NYC 
-        has become a reputable and well-known doorman/greeter service. Our team is up for every job, managing projects with the skill and experience our clients have come to expect.
-      %p We want our customers to be satisfied with our work, which is why we provide open communication channels throughout the entire duration of each project.
+      %h2.title-xl.margin About Us
+
+      .row
+        .col-sm-6
+          %img.max{src: '/images/bodyguard.jpg', width: '800', height: '600', alt: 'bodyguard'}
+        
+        .col-sm-6
+          %img{src: '/images/crown.svg', width: '30', height: '30', alt: 'proteus'}
+          %p
+            Fast, efficient, and honest, 
+            %strong Proteus NYC 
+            has become a reputable and well-known doorman/greeter service. Our team is up for every job, managing projects with the skill and experience our clients have come to expect.
+          %p We want our customers to be satisfied with our work, which is why we provide open communication channels throughout the entire duration of each project.
 
 
       
@@ -23,9 +33,7 @@
   .anchor#contact
   #contact-content
     .wrapper
-      %h2.title-xl
-        Contact
-        %i Us
+      %h2.title-xl Contact Us
 
 
       %form.contact-form#contact-form.os-animation{"data-os-animation" => "fadeIn", :method=>'post'}
@@ -66,7 +74,6 @@
       
 
 %ul.wip{style: 'border: 5px solid red; padding: 250px 50px; display: none'}
-  %li Google Analytics
   %li meta tags
   %li fb tags
   %li colors

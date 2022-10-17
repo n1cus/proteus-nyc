@@ -16,13 +16,6 @@
 @import header.sass
 @import footer.sass
 
-@import about.sass
-@import attractions.sass
-@import events.sass
-@import locations.sass
-@import contact.sass
-@import gallery.sass
-
 @import contact-form.sass
 
 .os-animation, .staggered-animation
@@ -38,9 +31,9 @@ body
   -webkit-text-size-adjust: 100%black
   color: $blue
   font-family: 'Hind', sans-serif
-  font-size: 14px
+  font-size: 18px
   font-weight: 400
-  line-height: 1.2
+  line-height: 1.25
 
   &.no-scroll
     height: 100%
@@ -137,275 +130,55 @@ img.max
   max-width: 100%
   height: auto
 
-.mfp-bg
-  -webkit-backdrop-filter: blur(5px)
-
-.mfp-arrow
-  opacity: 0.8
-  &:before
-    display: none
-  &:after
-    @include font-smoothing
-    border: 0 none
-    color: white
-    font-size: 40px
-    margin-top: -5px
-  &.mfp-arrow-right
-    &:after
-      @include angle-right
-  &.mfp-arrow-left
-    &:after
-      @include angle-left
-  @media (max-width: 900px)
-    @include transform(scale(1, 1))
-    height: 50px
-    margin: -5px 10px 0
-    text-shadow: 0 0 10px rgba(black, 0.3)
-    width: 34px
-    top: 20%
-    &:active
-      margin-top: -5px
-    &:after
-      margin-left: 10px
-
 
 #hero
-  padding-top: 150px
-  text-align: center
-
+  padding: 150px 0 90px
   h1
-    z-index: 1
-    position: relative
-    margin-bottom: 0
-    text-shadow: 0 0 5px rgba(black, 0.5)
-    @include gradient(rgba(black, 1), rgba(black, 0))
-    background-color: transparent
-    padding-bottom: 20px
-  .pic
-    display: inline-block
-    margin-top: -55px
-    box-shadow: -20px 20px 0 0 black, -21px 21px 0 0 $brown
-    position: relative
-    max-width: 90%    
-    &:after
-      @include horizontal-align
-      border-right: 1px solid $brown
-      bottom: -80px
+    font-size: 44px
+    font-weight: 500
+    max-width: 930px    
+    &:before
+      background: $yellow
       content: ""
-      height: 80px
-      position: absolute
-
+      display: block
+      height: 5px
+      margin-bottom: 35px
+      width: 50px
   @media (max-width: 767px)
-    padding-top: 120px
-    .pic
-      margin-top: -32px
-      box-shadow: -14px 14px 0 0 black, -15px 15px 0 0 $brown
-      max-width: 92%
-    
+    padding: 130px 0 60px
+    h1
+      font-size: 35px
 
-  ul.slider
-    width: 780px
-    max-width: 100%
-    li
-      padding-bottom: 75%
-      .picture
-        background: no-repeat center center
-        background-size: cover
-        height: 100%
-        left: 0
-        position: absolute
-        top: 0
-        width: 100%
-        z-index: 1
-        @include animation(grow 9s infinite ease-in-out)
-        &#slide-1
-          background-image: url(../images/cheers.jpg)
-          @media (max-width: 767px)
-            background-image: url(../images/cheers-sm.jpg)
-        &#slide-2
-          background-image: url(../images/rib.jpg)
-        &#slide-3
-          background-image: url(../images/plates.jpg)          
-        &#slide-4
-          background-image: url(../images/drink.jpg)
-          @media (max-width: 767px)
-            background-image: url(../images/drink-sm.jpg)
-        &#slide-5
-          background-image: url(../images/pasta.jpg)
-        &#slide-6
-          background-image: url(../images/bar.jpg)
-         
-      
+.banner
+  height: 500px
+  background: #DCD6D1 url(../images/banner_01.jpg) no-repeat center center
+  background-size: cover
+  @media (max-width: 767px)
+    height: 400px
+    background-image: url(../images/banner_01-sm.jpg)
 
 
-  .text
-    @include gradient(rgba(black, 0), rgba(black, 1))
-    background-color: transparent
-    padding-bottom: 80px
-    position: relative
-    z-index: 2
+.title-xl
+  color: $gray
+  font-weight: 600
+  text-transform: uppercase
+  font-size: 100px
+  line-height: 1
+  &.margin
+    transform: translateY(-40%)
+  @media (max-width: 767px)
+    font-size: 80px
+  @media (max-width: 600px)
+    font-size: 60px
 
-
-  p
-    max-width: 730px
-    margin: 100px auto 30px
 
 p
-  font-size: 17px
-  line-height: 1.7
-  font-weight: 300
-  text-shadow: 0 0 5px rgba(black, 0.5)
-  margin-bottom: 30px
+  margin-bottom: 20px
 
-.serif
-  font-family: 'Cormorant', serif
-  font-style: italic
-  font-size: 24px
-  line-height: 1.35
-
-
-*[class*="title-"]
-  font-family: 'Cormorant', serif
-  text-transform: uppercase
-  line-height: 1
-
-.title-xl  
-  font-size: 90px
-  color: $brown
-  margin-bottom: 30px
-  @media (max-width: 767px)
-    font-size: 57px
-
-.title-lg
-  font-size: 60px
-  margin-bottom: 25px
-  @media (max-width: 767px)
-    font-size: 36px
-
-.title-sm
-  font-size: 22px
-
-.marquee
-  margin-top: 60px
-  color: $brown
-  font-size: 36px
-  font-family: 'Cormorant', serif
-  font-style: italic
-  text-transform: uppercase
-  position: relative
-  --offset: 20vw
-  --move-initial: calc(-25% + var(--offset))
-  --move-final: calc(-50% + var(--offset))
-  z-index: 3
-  border: 1px solid $brown
-  border-width: 1px 0
-
-  .marquee__inner
-    padding: 16px 0 25px
-    line-height: 1
-    overflow: hidden
-    width: fit-content
-    display: flex
-    position: relative
-    transform: translate3d(var(--move-initial), 0, 0)
-    animation: marquee 18s linear infinite
-    ul      
-      white-space: nowrap
-      li
-        display: inline-block
-        &:after
-          content: url(../images/flower.svg)
-          transform: translateY(5px)
-          display: inline-block
-          padding: 0 25px
-
-  @media (max-width: 767px)
-    font-size: 30px
-
-
-.videoWrapper
-  max-height: 720px
-  max-width: 100%
-  position: relative    
-  height: 0
-  overflow: hidden
-  padding-bottom: 56.25%
-  margin-bottom: 35px
-  iframe
-    height: 100%
-    left: 0
-    max-height: 720px
-    max-width: 1240px
-    position: absolute
-    top: 0
-    width: 100%
-
-.animunderline
-  display: inline-block
-  position: relative
-  transition: all 0.25s ease
-  &:after
-    display: block
-    content: ""
-    border-top: 2px solid $brown
-    margin-top: 2px
-    transition: all 0.25s ease
-    transition-delay: 0.1s
-    width: 0
-    position: absolute
-  &:hover
-    color: $brown
-    &:after
-      width: 100%
-
-
-
-ul.contact-details
-  li
+#about-us-content
+  img
     margin-bottom: 20px
-    font-family: 'Cormorant', serif
-  a.phone
-    font-size: 24px    
-    font-variant-numeric: lining-nums
-
-  a.email
-    font-size: 18px
-    &:hover
-      color: $brown
-
-
-
-.mfp-wrap
-  -webkit-backdrop-filter: blur(4px)
-  backdrop-filter: blur(4px)
-
-.mfp-content
-  position: relative
-  width: auto
-  max-width: 1000px
-  margin: 20px auto
-  video
-    width: 100%
-    height: auto
-
-  .mfp-close
-    color: white
-
-
-@keyframes grow
-  0%
-    @include transform(scale(1,1))
-  50%
-    @include transform(scale(1.04,1.04))
-  100%
-    @include transform(scale(1,1))
-
-@-webkit-keyframes grow
-  0%
-    @include transform(scale(1,1))
-  50%
-    @include transform(scale(1.04,1.04))
-  100%
-    @include transform(scale(1,1))
-
-
+  @media (min-width: 768px)
+    .col-sm-6:last-child
+      margin-top: 60px
+      max-width: 520px
