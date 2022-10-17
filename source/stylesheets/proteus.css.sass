@@ -29,11 +29,13 @@ html, body
 
 body
   -webkit-text-size-adjust: 100%black
-  color: $blue
+  color: $bluish
   font-family: 'Hind', sans-serif
-  font-size: 18px
+  font-size: 20px
   font-weight: 400
   line-height: 1.25
+  @media (max-width: 767px)
+    font-size: 18px
 
   &.no-scroll
     height: 100%
@@ -171,14 +173,99 @@ img.max
   @media (max-width: 600px)
     font-size: 60px
 
+.title-md
+  font-weight: 600
+  text-transform: uppercase
+  margin-bottom: 25px
+  line-height: 1
+  font-size: 30px
+
+.title-sm
+  font-weight: 600
+  text-transform: uppercase
+  margin-bottom: 20px
+  line-height: 1
+  font-size: 24px
 
 p
   margin-bottom: 20px
 
 #about-us-content
+  padding-bottom: 60px
+  @media (max-width: 767px)
+    padding-bottom: 30px
   img
     margin-bottom: 20px
   @media (min-width: 768px)
     .col-sm-6:last-child
       margin-top: 60px
       max-width: 520px
+
+
+#doorman
+  background: $blue
+  color: rgba(white, 0.7)
+  padding: 60px 0
+
+  .border
+    border-top: 5px solid $yellow
+    padding-top: 60px
+
+  em, .title-md
+    color: $yellow
+
+  @media (max-width: 767px)
+    .border
+      padding-top: 40px
+
+
+ul.list
+  li
+    font-size: 86%
+    margin-bottom: 10px
+    margin-left: 12px
+    padding-left: 22px
+    position: relative
+    &:before
+      color: $yellow
+      content: "»"
+      left: 0
+      position: absolute
+      top: -2px
+    strong
+      font-weight: 600
+
+#services-content
+  padding: 0 0 80px 0
+  .title-xl
+    text-align: center
+    color: #3f5465
+    margin-bottom: 30px
+
+  .border
+    border-top: 5px solid $yellow
+    padding-top: 20px
+  img.shield
+    display: block
+    margin: -0 auto -20px
+    position: relative
+    transform: translateY(-40%)
+    @media (max-width: 767px)
+      width: 90px
+      height: auto
+      transform: translateY(-30%)
+  .row
+    img
+      margin-bottom: 25px
+      width: 100%
+  ul.list
+    li
+      margin-left: 0
+      margin-bottom: 20px
+      padding-left: 0
+      &:before
+        position: relative
+        margin-right: 5px
+        display: inline-block
+
+
