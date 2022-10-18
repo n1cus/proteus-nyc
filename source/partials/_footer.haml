@@ -1,9 +1,35 @@
 %footer#footer
   .wrapper
 
-    %img{:src=>"/images/proteus-alt.svg", :alt=>"Proteus NYC", :width=>"118", :height=>"170"}
-    
-    %h3 How to reach us
+    .text-center
+      %img{:src=>"/images/proteus-alt.svg", :alt=>"Proteus NYC", :width=>"118", :height=>"170"}      
+      %h3 How to reach us
+
+    .border
+      .row
+        .col-sm-4
+          .flex
+            .icon.phone
+            .txt
+              %strong Telephone
+              %a{href: 'tel:9173591191'} 917-359-1191
+
+        .col-sm-4
+          .flex
+            .icon.email
+            .txt
+              %strong Email
+              %a{href: 'mailto:info@proteusnyc.com'} info@proteusnyc.com
+        .col-sm-4
+          .flex
+            .icon.address
+            .txt
+              %strong Address
+              %address
+                PO Box 280027
+                %br
+                Brooklyn, NY 11228
+
 
 
 

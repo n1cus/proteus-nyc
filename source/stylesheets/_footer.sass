@@ -1,107 +1,49 @@
 footer#footer
-  padding-top: 80px
-  position: relative
+  background: $blue
+  color: white
+  padding-bottom: 60px
+  font-size: 18px
+  img
+    transform: translateY(-70px)
+    margin: 0 auto -20px
+    display: block
 
-  a
-    transition: 0.25s
+  h3
+    font-size: 50px
+    font-weight: 600
+    margin-bottom: 50px
+    @media (max-width: 767px)
+      font-size: 40px
+      margin-bottom: 40px
 
-  .wrapper    
-    z-index: 2
-    position: relative
-    &:first-child
-      @media (min-width: 768px)
-        display: flex
-        justify-content: space-between
 
-  video
-    position: absolute
-    z-index: 1
-    bottom: 0
-    height: 100%
-    width: auto
-    left: 0
-    opacity: 0.5
+  .border
+    border-bottom: 5px solid $yellow
+    padding-bottom: 30px
 
-  .logos
-    a
-      display: inline-block
-      margin-bottom: 20px
-      &:hover
-        opacity: 0.7
-
-  h6
-    font-family: 'Cormorant', serif
-    font-size: 24px
-    margin-bottom: 20px
-
-  ul.social
-    margin-bottom: 40px
-    li
-      display: inline-block
-      &:not(:last-child)
-        margin-right: 20px
-      a
-        color: $brown
-        font-size: 24px
-        &:hover
-          color: white
-
-  ul.contact-details
-    li
-      margin-bottom: 20px
-      font-family: 'Cormorant', serif
-  a.phone
-    font-size: 24px    
-    font-variant-numeric: lining-nums
-
-  a.email
-    font-size: 18px
-    &:hover
-      color: $brown
-  
-  .copyright
-    border-top: 1px solid rgba(white, 0.5)
-    font-size: 10px
-    letter-spacing: 1px
-    padding: 25px 0
-    text-align: center
-    text-transform: uppercase
-
-    a.sz
-      color: $brown
-      &:before
-        content: " | "
-        margin: 0 5px
-        color: white
-
-  nav
-    text-transform: uppercase
-    li
+    .flex
+      display: flex
+      align-items: center
       margin-bottom: 30px
+
+    .icon
+      background: $yellow url(../images/icon-phone.svg) no-repeat center center
+      border-radius: 50%
+      height: 80px
+      margin-right: 30px
+      width: 80px
+      &.email
+        background-image: url(../images/icon-email.svg)
+      &.address
+        background-image: url(../images/icon-address.svg)
+
+
+    strong
       font-weight: 500
+      display: block
 
-
-
-  @media (max-width: 767px)
-    text-align: center
-    padding-top: 40px
-
-    nav
-      padding-top: 20px
-
-    video
-      display: none
-
-    .details
-      padding-top: 30px
-
-    .copyright
-      margin-top: 35px
-      a.sz
-        display: block
-        margin-top: 10px
-        &:before
-          display: none
-
-
-
+    a, address
+      color: rgba(white, 0.5)
+    a
+      &:hover
+        color: $yellow
