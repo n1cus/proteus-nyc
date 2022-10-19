@@ -5,7 +5,7 @@ a, button
       @include box-sizing
       @include transition
       background: transparent
-      border: 1px solid $brown
+      border: 1px solid $blue
       border-radius: 2px
       cursor: pointer
       display: inline-block
@@ -26,7 +26,7 @@ a, button
       &:before
         @include rotate(6)
         @include transition(all 0.4s ease)
-        background: darken($brown, 10%)
+        background: darken($blue, 10%)
         content: ""
         height: 200%
         left: -103%
@@ -35,7 +35,7 @@ a, button
         width: 100%
         z-index: 1
       &:hover
-        box-shadow: 0 0 10px rgba($brown, 0.75)
+        box-shadow: 0 0 10px rgba($blue, 0.75)
         transform: scale(1.01)
         color: white        
         &:before
@@ -49,6 +49,6 @@ a, button
         padding: 12px
 
       &.fill
-        background: $brown
+        background: $blue
         color: white
 

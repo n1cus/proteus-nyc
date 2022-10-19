@@ -2,89 +2,44 @@ form.contact-form
 
   .group        
     margin-bottom: 25px
-    position: relative
-    &.fade
-      opacity: 0.55
 
   label
-    text-transform: uppercase
-    font-weight: 500
-    position: absolute
-    top: 10px
-    font-size: 13px
-    transition: all 0.15s ease
-    i
-      font-weight: 400
+    font-size: 15px
+    margin-bottom: 5px
+    display: block
+    &.sending
+      opacity: 0.55
+    &.error
+      color: $error
   
-  input, textarea, select
+  input, textarea
     @include box-sizing
     @include appearance-none
     transition: all 0.15s ease
-    background: transparent no-repeat right center
-    border-radius: 0
-    border: 1px solid $brown
-    border-width: 0 0 1px
-    color: white
+    background: #f0f1f1
+    border-radius: 2px
+    border: 2px solid #f0f1f1
+    color: $blue
     display: block
-    font-family: 'Montserrat', sans-serif
+    font-family: 'Hind', sans-serif
     font-weight: 500
     font-size: 16px
-    padding: 15px 0 5px
+    padding: 3px 6px
     width: 100%
     @media (max-width: 767px)
       font-size: 16px
     &.error
       border-color: $error
-      + label
-        color: $error
+      background: rgba($error, 0.1)
     &:focus, &.focus
-      border-color: $orange
+      border-color: rgba($bluish, 0.4s)
       outline: 0 none
-      + label
-        top: 0
-        font-size: 11px
-        color: $orange
+      background: darken(#f0f1f1, 2%)
 
     &[disabled="disabled"]
       cursor: default
       pointer-events: none
       opacity: 0.6
-      + label
-        opacity: 0.6
-
-  input, textarea
-    &.focus:not(:focus)
-      color: $orange
-
-  input[type=number]
-    -moz-appearance: textfield
-  input::-webkit-outer-spin-button, input::-webkit-inner-spin-button
-    -webkit-appearance: none
-
-  #date
-    background-image: url(../images/icon-calendar.svg)
-    &:focus, &.focus
-      background-image: url(../images/icon-calendar-focus.svg)
-    &:not(.focus)
-      color: transparent
-
-  #time
-    background-image: url(../images/icon-time.svg)
-    &:focus, &.focus
-      background-image: url(../images/icon-time-focus.svg)
-
-  #location
-    background-image: url(../images/icon-location.svg)
-    &:focus, &.focus
-      background-image: url(../images/icon-location-focus.svg)
-      
-  select
-    font-size: 13px
-    text-transform: uppercase
-    background-image: url(../images/icon-select.svg)
-    &.focus
-      background-image: url(../images/icon-select-focus.svg)
-      color: $orange
 
   textarea
     min-height: 140px
@@ -92,20 +47,26 @@ form.contact-form
 
   span.error
     color: $error
-    margin-top: 3px
+    margin-top: 4px
     display: block
     text-align: left
+    font-size: 14px
 
-  .write-in
-    display: none
+  .col-sm-6
+    @media (min-width: 768px)
+      &:first-child
+        padding-right: 10px
+      &:last-child
+        padding-left: 10px
+
 
 
   .btn
     &:focus
       outline: 0 none
     &.sending
-      background: $orange
-      border-color: $orange
+      background: $bluish
+      border-color: $bluish
       font-style: italic
     &.sent
       color: white
@@ -126,15 +87,8 @@ form.contact-form
     line-height: 1.2
     text-align: center
     font-size: 18px
-
-
-.daterangepicker
-  .calendar-table  
-    color: black
-    td.active
-      background: $brown
-
-
+    strong
+      font-weight: 600
 
 
 

@@ -129,25 +129,27 @@
         .row
           .col-sm-6
             .group
+              %label{:for=>"name"} Name
               %input{:type => "text", :name => "name", :id => "name"}
-              %label.absolute{:for=>"name"} Name
+              
 
           .col-sm-6
             .group
-              %input{:type => "text", :pattern => "[0-9]*", :name => "phone", :id => "phone"}
-              %label.absolute{:for=>"phone"} Phone
+              %label{:for=>"phone"} Phone
+              %input{:type => "text", :pattern => "[0-9]*", :name => "phone", :id => "phone"}              
 
         .row
           .col-sm-12
             .group
-              %input{:type => "text", :name => "email", :id => "email"}
-              %label.absolute{:for=>"email"} Email
+              %label{:for=>"email"} Email
+              %input{:type => "text", :name => "email", :id => "email"}              
 
         .row
           .col-sm-12
             .group
+              %label{:for=>"message"} Message
               %textarea{:name => "message", :id => "message"}
-              %label.absolute{:for=>"message"} Message
+              
 
         .action
           %button.btn.uppercase.block.fill{:type=>'submit'}
@@ -156,20 +158,3 @@
 
 
 
-
-
-
-
-      
-
-%ul.wip{style: 'border: 5px solid red; padding: 250px 50px; display: none'}
-  %li meta tags
-  %li fb tags
-  %li colors
-  %li fonts
-  %li form
-  %li JS
-  %li css
-:javascript
-  if (location.hostname === "localhost")
-  $('.wip').show();
