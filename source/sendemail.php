@@ -6,7 +6,7 @@ $emailFrom = $_POST['email'];
 $headers = "MIME-Version: 1.0" . "\r\n";
 $headers .= "Content-type:text/html;charset=UTF-8" . "\r\n";
 $headers .= 'Reply-To: <'.$emailFrom.'>' . "\r\n";
-$emailTo = "nico@szstudios.net";
+$emailTo = "info@proteusnyc.com";
 $subject = "Contact from Proteus NYC's Website";
 
 $mensaje = <<<MAIL
