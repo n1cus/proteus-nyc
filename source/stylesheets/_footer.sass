@@ -47,3 +47,20 @@ footer#footer
     a
       &:hover
         color: $yellow
+
+  .copyright
+    padding: 20px 0 0
+    font-size: 12px
+    color: $yellow
+    @media (min-width: 550px)
+      display: flex
+      justify-content: space-between
+
+    a
+      strong
+        font-weight: 600
+    @media (max-width: 549px)
+      text-align: center
+      span
+        display: block
+        margin-bottom: 10px

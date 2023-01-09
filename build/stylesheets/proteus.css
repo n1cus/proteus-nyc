@@ -3159,7 +3159,22 @@ footer#footer {
       color: rgba(255, 255, 255, 0.5); }
     footer#footer .border a:hover {
       color: #edbd5f; }
-
+  footer#footer .copyright {
+    padding: 20px 0 0;
+    font-size: 12px;
+    color: #edbd5f; }
+    @media (min-width: 550px) {
+      footer#footer .copyright {
+        display: flex;
+        justify-content: space-between; } }
+    footer#footer .copyright a strong {
+      font-weight: 600; }
+    @media (max-width: 549px) {
+      footer#footer .copyright {
+        text-align: center; }
+        footer#footer .copyright span {
+          display: block;
+          margin-bottom: 10px; } }
 form.contact-form .group {
   margin-bottom: 25px; }
 
@@ -3261,7 +3276,7 @@ html, body {
   overflow-x: hidden; }
 
 body {
-  -webkit-text-size-adjust: 100%black;
+  -webkit-text-size-adjust: 100%;
   color: #3f5465;
   font-family: 'Hind', sans-serif;
   font-size: 20px;
