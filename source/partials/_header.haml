@@ -1,22 +1,22 @@
-%header#header  
+- is_home = current_page.path == 'index.html'
+- anchor_prefix = is_home ? '' : '/'
+
+%header#header
   .wrapper
     .border
-      %a.logo.scroll-to-anchor{:href=>"#hero"}
-        %img{:src=>"/images/proteus.svg", :alt=>"Proteus NYC", :width=>"118", :height=>"50"}
+      %a.logo{href: "#{anchor_prefix}#hero", class: (is_home ? 'scroll-to-anchor' : nil)}
+        %img{src: "/images/proteus.svg", alt: "Proteus NYC", width: "118", height: "50"}
 
-      %nav.staggered-animation-container{:role=>"navigation"}
-        %ul.index
+      %nav.staggered-animation-container{role: "navigation"}
+        %ul{class: (is_home ? 'index' : nil)}
           %li.staggered-animation{"data-os-animation" => "fadeInUp", "data-os-animation-delay" => "0.1s"}
-            %a.animunderline{:href=>"#about-us"} About Us
+            %a.animunderline{href: "#{anchor_prefix}#about-us"} About Us
           %li.staggered-animation{"data-os-animation" => "fadeInUp", "data-os-animation-delay" => "0.2s"}
-            %a.animunderline{:href=>"#services"} Services
+            %a.animunderline{href: "#{anchor_prefix}#services"} Services
           %li.staggered-animation{"data-os-animation" => "fadeInUp", "data-os-animation-delay" => "0.3s"}
-            %a.animunderline{:href=>"#special-events"} Special Events
+            %a.animunderline{href: "#{anchor_prefix}#special-events"} Special Events
           %li.staggered-animation{"data-os-animation" => "fadeInUp", "data-os-animation-delay" => "0.4s"}
-            %a.animunderline{:href=>"#contact"} Contact        
+            %a.animunderline{href: "#{anchor_prefix}#contact"} Contact
 
-      %button.lines-button.x{"aria-label" => "Toggle Navigation", :role => "button", :type => "button"}
+      %button.lines-button.x{"aria-label" => "Toggle Navigation", role: "button", type: "button"}
         %span.lines
-
-  
-
