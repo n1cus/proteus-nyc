@@ -1,5 +1,6 @@
 - is_home = current_page.path == 'index.html'
 - anchor_prefix = is_home ? '' : '/'
+- forms_active = current_page.path.start_with?('forms/')
 
 %header#header
   .wrapper
@@ -18,5 +19,16 @@
           %li.staggered-animation{"data-os-animation" => "fadeInUp", "data-os-animation-delay" => "0.4s"}
             %a.animunderline{href: "#{anchor_prefix}#contact"} Contact
 
-      %button.lines-button.x{"aria-label" => "Toggle Navigation", role: "button", type: "button"}
+          %li.forms-dropdown.staggered-animation{class: (forms_active ? "active" : nil), "data-os-animation" => "fadeInUp", "data-os-animation-delay" => "0.5s"}
+            %button.forms-toggle{type: "button", "aria-expanded" => "false", "aria-controls" => "forms-menu"}
+              Work with us
+            %ul#forms-menu.forms-submenu
+              %li
+                %a{href: "/forms/i9/"} I-9 Form
+              %li
+                %a{href: "/forms/application-form/"} Application Form
+              %li
+                %a{href: "/forms/independent-contractor-agreement/"} Independent Contractor Agreement
+
+      %button.lines-button.x{"aria-label" => "Toggle Navigation", "aria-expanded" => "false", role: "button", type: "button"}
         %span.lines

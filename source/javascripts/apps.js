@@ -3,16 +3,24 @@ headerHeight = function() {
   $('header#header').height($(window).height());
   // $('header#header').addClass('scroll');
 }
+// Close the forms dropdown and synchronize its accessibility state.
+function closeFormsDropdown() {
+  var dropdown = $('header#header .forms-dropdown');
+  dropdown.removeClass('is-open');
+  dropdown.find('.forms-toggle').attr('aria-expanded', 'false');
+}
+
 navExpands = function () {
   $('header#header').addClass('nav-is-open');
-  $('button.lines-button.x').addClass('close');
+  $('button.lines-button.x').addClass('close').attr('aria-expanded', 'true');
   // $('section, footer').addClass('blur');
   $('body').addClass('no-scroll');
   headerHeight();
 }
 navCollapses = function () {
   $('header#header').removeClass('nav-is-open');
-  $('button.lines-button.x').removeClass('close');
+  $('button.lines-button.x').removeClass('close').attr('aria-expanded', 'false');
+  closeFormsDropdown();
   $('body').removeClass('no-scroll');
   // $('section, footer').removeClass('blur');
   $('header#header').height('');
@@ -20,19 +28,15 @@ navCollapses = function () {
 
 mobileClass = function () {
   var windowWidth = $(window).width();
-  if ( windowWidth < 900 ) {
-    $('body').addClass('mobile');
-    $('button.lines-button.x').hasClass('close');
-    if ($('nav .wrapper').hasClass('closed')) {
-      navExpands();
-    }
-    
-  } else {
-    $('body').removeClass('mobile');
-    if (!$('nav .wrapper').hasClass('closed')) {
-      navCollapses();
-    }
 
+  // Preserve the existing body class breakpoint.
+  $('body').toggleClass('mobile', windowWidth < 900);
+
+  // Match the breakpoint used by the header styles.
+  if (windowWidth >= 768 && $('header#header').hasClass('nav-is-open')) {
+    navCollapses();
+  } else if (windowWidth < 768 && $('header#header').hasClass('nav-is-open')) {
+    headerHeight();
   }
 }
 
@@ -80,16 +84,42 @@ $(document).ready(function(){
   });
 
   $('ul.index').onePageNav({
+    // Only section anchors belong to the one-page navigation.
+    filter: 'a[href^="#"]',
     currentClass: 'active',
     scrollSpeed: 750,
     scrollThreshold: 0.2,
     easing: 'swing',
   });
 
-  // Mobile Nav, close it when clicking on a nav item
-  $('header nav a').click(function(){
-    if ($('header').hasClass('nav-is-open')) {
-      $('button.lines-button.x').click();
+  // Toggle the forms dropdown on desktop and mobile.
+  $('header#header .forms-toggle').on('click', function() {
+    var dropdown = $(this).closest('.forms-dropdown');
+    var isOpen = dropdown.toggleClass('is-open').hasClass('is-open');
+    $(this).attr('aria-expanded', isOpen ? 'true' : 'false');
+  });
+
+  // Close on outside clicks or Escape.
+  $(document).on('click', function(event) {
+    if (!$(event.target).closest('header#header .forms-dropdown').length) {
+      closeFormsDropdown();
+    }
+  });
+
+  $(document).on('keydown', function(event) {
+    var dropdown = $('header#header .forms-dropdown.is-open');
+    if ((event.key === 'Escape' || event.keyCode === 27) && dropdown.length) {
+      closeFormsDropdown();
+      dropdown.find('.forms-toggle').focus();
+    }
+  });
+
+  // Close the mobile navigation only when following an actual link.
+  $('header#header nav a').click(function(){
+    if ($('header#header').hasClass('nav-is-open')) {
+      navCollapses();
+    } else {
+      closeFormsDropdown();
     }
   });
 
